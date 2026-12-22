@@ -1,0 +1,5 @@
+Method,Temporal shift,Temporal + mechanism shift
+"TRACE-Agent, DeepSeek-V4-Flash",0.0271 (0.0082),0.0236 (0.0038)
+"Direct estimation, DeepSeek-V4-Flash",0.0586 (0.0118),0.0266 (0.0077)
+"TRACE-Agent, Qwen3-4B",0.0401 (0.0055),0.0220 (0.0042)
+"Direct estimation, Qwen3-4B",0.2511 (0.0657),0.2368 (0.0366)

@@ -1,0 +1,8 @@
+{
+  "benchmark": "tracebench",
+  "seeds": [
+    2026
+  ],
+  "seeding": "stream",
+  "runs": 1
+}

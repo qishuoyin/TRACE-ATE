@@ -1,0 +1,20 @@
+{
+  "benchmark": "tracebench",
+  "features": "bow",
+  "groups": "benchmark_bow",
+  "seeds": [
+    2026
+  ],
+  "seeding": "stream",
+  "runs": 1,
+  "adam_epochs": 100,
+  "sgd_epochs": 300,
+  "adam_patience": 2,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "transfer_learning_rate": 0.001,
+  "l1_reg": 0.001,
+  "restore_best": true,
+  "trim": 0.01,
+  "val_ratio": 0.2
+}

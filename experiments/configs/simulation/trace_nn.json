@@ -1,0 +1,25 @@
+{
+  "benchmark": "simulation",
+  "seeds": [
+    2026
+  ],
+  "seeding": "stream",
+  "runs": 1,
+  "save_nuisances": false,
+  "val_ratio": 0.1,
+  "row_generator": "torch",
+  "factor_start": "arpack",
+  "width": 300,
+  "sparsity": 10,
+  "target_sparsity": 10,
+  "r_bar": 10,
+  "m_source": 100,
+  "m_target": 100,
+  "delta": 1.0,
+  "patience": 100,
+  "depth": 4,
+  "epochs": 100,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "tau": 0.005
+}

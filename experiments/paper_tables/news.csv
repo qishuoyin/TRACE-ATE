@@ -1,0 +1,8 @@
+Method,RMSE (SE)
+l1-TCL (DragonNet),0.6075 (0.0751)
+l1-TCL (TARNet),0.3518 (0.0424)
+Finetune LASSO,0.2381 (0.0205)
+Finetune Vanilla-NN,0.3107 (0.0348)
+FIDDLE (source only),0.8785 (0.1458)
+FIDDLE (target only),0.3030 (0.0315)
+TRACE-NN,0.2278 (0.0218)

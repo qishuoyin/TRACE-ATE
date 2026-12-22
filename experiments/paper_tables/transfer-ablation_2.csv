@@ -1,0 +1,7 @@
+Decision,TRACE-Agent,Target only
+"Relearn, factual",0.15326,0.15960
+"Relearn, counterfactual",0.15754,0.16458
+"Relearn, propensity",0.00812,0.01543
+"Reuse, factual",0.13583,0.13891
+"Reuse, counterfactual",0.13776,0.14094
+"Reuse, propensity",0.00758,0.01527

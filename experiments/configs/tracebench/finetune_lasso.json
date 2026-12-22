@@ -1,0 +1,12 @@
+{
+  "benchmark": "tracebench",
+  "features": "bow",
+  "groups": "benchmark_bow",
+  "seeds": [
+    2026
+  ],
+  "seeding": "stream",
+  "runs": 3,
+  "lasso_alpha": 0.01,
+  "val_ratio": 0.2
+}

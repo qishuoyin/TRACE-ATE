@@ -1,0 +1,49 @@
+{
+  "checkpoint": "Qwen/Qwen3-4B-Instruct-2507",
+  "hidden_states_family": "qwen3",
+  "server": {
+    "model": "qwen3-4b-instruct",
+    "profile": "qwen3-4b-instruct",
+    "sampling_mode": "instruct"
+  },
+  "trace_agent": {
+    "reflect_max_tokens": 8192,
+    "max_inflight": 64,
+    "request_timeout": 600.0,
+    "workers": 1
+  },
+  "direct_reading": {
+    "context_window": 262144,
+    "max_tokens": 16384,
+    "max_inflight": 16,
+    "request_timeout": 600.0,
+    "workers": 3
+  },
+  "kir": {
+    "keyword_max_tokens": 4096,
+    "ate_max_tokens": 32768,
+    "input_token_cap": 227328,
+    "max_inflight": 16,
+    "request_timeout": 1200.0,
+    "workers": 3
+  },
+  "plan_execute": {
+    "max_tokens": 81920,
+    "python_threads": 2,
+    "max_inflight": 16,
+    "request_timeout": 1800.0,
+    "workers": 3
+  },
+  "prompt_rounds": {
+    "max_inflight": 64,
+    "request_timeout": 600.0
+  },
+  "vllm_args": [
+    "--max-model-len",
+    "262144",
+    "--enable-prefix-caching",
+    "--enable-auto-tool-choice",
+    "--tool-call-parser",
+    "hermes"
+  ]
+}

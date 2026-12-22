@@ -1,0 +1,21 @@
+{
+  "benchmark": "tracebench",
+  "features": "bow",
+  "groups": "benchmark_bow",
+  "seeds": [
+    2026
+  ],
+  "seeding": "stream",
+  "runs": 3,
+  "width": 300,
+  "sparsity": 20,
+  "r_bar": 20,
+  "m": 100,
+  "depth": 4,
+  "epochs": 100,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "tau": 0.005,
+  "patience": 64,
+  "val_ratio": 0.2
+}

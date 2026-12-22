@@ -1,0 +1,52 @@
+{
+  "checkpoint": "google/gemma-4-12B-it",
+  "hidden_states_family": "gemma-4",
+  "server": {
+    "model": "gemma-4-12b-it",
+    "profile": "gemma-4-12b-it",
+    "sampling_mode": "thinking"
+  },
+  "trace_agent": {
+    "reflect_max_tokens": 8192,
+    "max_inflight": 21,
+    "request_timeout": 600.0,
+    "workers": 1
+  },
+  "direct_reading": {
+    "context_window": 262144,
+    "max_tokens": 16384,
+    "max_inflight": 16,
+    "request_timeout": 600.0,
+    "workers": 3
+  },
+  "kir": {
+    "keyword_max_tokens": 4096,
+    "ate_max_tokens": 163840,
+    "input_token_cap": 98304,
+    "max_inflight": 16,
+    "request_timeout": 5400.0,
+    "workers": 3
+  },
+  "plan_execute": {
+    "max_tokens": 81920,
+    "python_threads": 2,
+    "max_inflight": 16,
+    "request_timeout": 1800.0,
+    "workers": 3
+  },
+  "prompt_rounds": {
+    "max_inflight": 21,
+    "request_timeout": 600.0
+  },
+  "vllm_args": [
+    "--dtype",
+    "auto",
+    "--gpu-memory-utilization",
+    "0.90",
+    "--enable-auto-tool-choice",
+    "--tool-call-parser",
+    "gemma4",
+    "--reasoning-parser",
+    "gemma4"
+  ]
+}

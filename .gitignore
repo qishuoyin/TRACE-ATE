@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Data, runs and the external baselines' code are never committed
+/data/
+/outputs/
+/baseline_external/L1-TCL/
+/baseline_external/causal-bert-pytorch/
+.env

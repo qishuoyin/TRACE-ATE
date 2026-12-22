@@ -1,0 +1,17 @@
+# Needed only to extract hidden states of DeepSeek-V4:
+#
+#   pip install experiments/hidden_states/vllm_plugin
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trace-ate-vllm-plugin"
+version = "0.1.0"
+description = "Load DeepSeek-V4 in vLLM as an embedding model"
+
+[project.entry-points."vllm.general_plugins"]
+trace_ate_deepseek = "trace_ate_vllm_plugin:register"
+
+[tool.setuptools]
+py-modules = ["trace_ate_vllm_plugin"]

@@ -1,0 +1,78 @@
+diff --git a/TCL/experiment/models.py b/TCL/experiment/models.py
+index b7d7718..d0cf33b 100644
+--- a/TCL/experiment/models.py
++++ b/TCL/experiment/models.py
+@@ -134,12 +134,13 @@ class DragonNet(nn.Module):
+     3-headed dragonnet architecture
+     """
+ 
+-    def __init__(self, in_features, out_features=[200, 100, 1]):
++    def __init__(self, in_features, out_features=[200, 100, 1], seed=0):
+         super(DragonNet, self).__init__()
++        self.seed = seed
+ 
+         # representation layers 3 : block1
+         # units in kera = out_features
+-        i = 0
++        i = self.seed
+         torch.manual_seed(i)
+         np.random.seed(i)
+         random.seed(i)
+@@ -184,7 +185,7 @@ class DragonNet(nn.Module):
+         Args:
+             std: Standard deviation of Random normal distribution (default: 1)
+         """
+-        i = 0
++        i = getattr(self, 'seed', 0)
+         torch.manual_seed(i)
+         np.random.seed(i)
+         random.seed(i)
+@@ -216,9 +217,9 @@ class DragonNet(nn.Module):
+         return torch.cat((t0_out, t1_out, propensity_head, epsilons), 1)
+ 
+ class DragonNet_transfer(DragonNet):
+-    def __init__(self, in_features,parm, out_features=[200, 100, 1]):
++    def __init__(self, in_features,parm, out_features=[200, 100, 1], seed=0):
+         self.parm = parm
+-        super().__init__(in_features, out_features)
++        super().__init__(in_features, out_features, seed=seed)
+         self.init_params()
+     def init_params(self):
+         self.representation_block.apply(weights_init_zero)
+@@ -288,12 +289,13 @@ class TarNet(nn.Module):
+     3-headed tarnet architecture
+     """
+ 
+-    def __init__(self, in_features, out_features=[200, 100, 1]):
++    def __init__(self, in_features, out_features=[200, 100, 1], seed=0):
+         super(TarNet, self).__init__()
++        self.seed = seed
+ 
+         # representation layers 3 : block1
+         # units in kera = out_features
+-        i = 0
++        i = self.seed
+         torch.manual_seed(i)
+         np.random.seed(i)
+         random.seed(i)
+@@ -337,7 +339,7 @@ class TarNet(nn.Module):
+         Args:
+             std: Standard deviation of Random normal distribution (default: 1)
+         """
+-        i = 0
++        i = getattr(self, 'seed', 0)
+         torch.manual_seed(i)
+         np.random.seed(i)
+         random.seed(i)
+@@ -364,9 +366,9 @@ class TarNet(nn.Module):
+ 
+ 
+ class TarNet_transfer(TarNet):
+-    def __init__(self, in_features,parm, out_features=[200, 100, 1]):
++    def __init__(self, in_features,parm, out_features=[200, 100, 1], seed=0):
+         self.parm = parm
+-        super().__init__(in_features, out_features)
++        super().__init__(in_features, out_features, seed=seed)
+         self.init_params()
+     def init_params(self):
+         self.representation_block.apply(weights_init_zero)

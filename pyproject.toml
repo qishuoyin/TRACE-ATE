@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trace-ate"
+description = "TRACE: estimating average treatment effects from text under covariate and posterior shift"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Jianqing Fan" }, { name = "Ruirong Feng" }, { name = "Qishuo Yin" }]
+keywords = ["causal inference", "average treatment effect", "transfer learning", "LLM agents"]
+dynamic = ["version"]
+dependencies = ["numpy>=1.24", "pandas>=2.1", "scipy>=1.10", "scikit-learn>=1.3,<1.14"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2612.06351"
+
+[project.optional-dependencies]
+llm = ["openai>=1.40", "httpx>=0.27"]
+ml = ["torch>=2.1"]
+text = ["transformers>=4.40", "nltk>=3.8", "tqdm>=4.60"]
+figures = ["matplotlib>=3.7"]
+bench = ["trace-ate[ml,text,llm]", "bertopic>=0.16", "sentence-transformers>=2.7",
+         "umap-learn>=0.5", "hdbscan>=0.8.33"]
+all = ["trace-ate[llm,ml,text,figures]"]
+dev = ["trace-ate[all]", "pytest>=7.4", "pytest-xdist>=3.5", "ruff>=0.6", "shellcheck-py>=0.10"]
+
+# Only the methods are installed. Experiments run from a checkout: python -m experiments
+[tool.setuptools.packages.find]
+include = ["trace_ate*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "trace_ate.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "W"]
+ignore = ["B008", "E731"]        # frozen config defaults; short lambdas
+
+[tool.ruff.lint.per-file-ignores]
+"experiments/peerread/evidence.py" = ["E501"]     # long regular expressions

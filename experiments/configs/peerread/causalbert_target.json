@@ -1,0 +1,9 @@
+{
+  "benchmark": "peerread",
+  "seeds": [
+    2026
+  ],
+  "seeding": "stream",
+  "runs": 1,
+  "max_length": 250
+}

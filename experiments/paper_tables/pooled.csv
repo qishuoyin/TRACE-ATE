@@ -1,0 +1,9 @@
+Method,RMSE (SE)
+FIDDLE (pooled),0.0352
+TARNet (pooled),0.0494
+DragonNet (pooled),0.0481
+CausalBERT (pooled),0.0515
+TRACE-NN,0.0327
+"TRACE-NN, late-chunk",0.0348
+"Pooled agent, Qwen3-4B",0.0690
+"TRACE-Agent, Qwen3-4B",0.0381

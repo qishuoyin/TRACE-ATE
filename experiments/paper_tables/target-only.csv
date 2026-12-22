@@ -1,0 +1,11 @@
+Method,RMSE (SE)
+CausalBERT,0.0788
+FIDDLE (target only),0.0368
+TARNet (target only),0.0392
+DragonNet (target only),0.0594
+"TRACE-Agent, DeepSeek-V4-Flash",0.0270
+"TRACE-Agent, Qwen3.6-27B",0.0276
+"TRACE-Agent, GPT-OSS-120B",0.0326
+"TRACE-Agent, Gemma-4-12B",0.0362
+"TRACE-Agent, GPT-OSS-20B",0.0363
+"TRACE-Agent, Qwen3-4B",0.0493

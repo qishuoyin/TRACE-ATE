@@ -1,0 +1,63 @@
+{
+  "checkpoint": "deepseek-ai/DeepSeek-V4-Flash",
+  "hidden_states_family": "deepseek-v4",
+  "server": {
+    "model": "deepseek-v4-flash",
+    "profile": "deepseek-v4",
+    "sampling_mode": "thinking"
+  },
+  "trace_agent": {
+    "reflect_max_tokens": 8192,
+    "max_inflight": 64,
+    "request_timeout": 600.0,
+    "workers": 1
+  },
+  "direct_reading": {
+    "context_window": 262144,
+    "max_tokens": 16384,
+    "max_inflight": 16,
+    "request_timeout": 1200.0,
+    "workers": 3
+  },
+  "kir": {
+    "keyword_max_tokens": 4096,
+    "ate_max_tokens": 98304,
+    "input_token_cap": 161792,
+    "max_inflight": 16,
+    "request_timeout": 1200.0,
+    "workers": 3
+  },
+  "plan_execute": {
+    "max_tokens": 81920,
+    "python_threads": 4,
+    "max_inflight": 16,
+    "request_timeout": 1800.0,
+    "workers": 3
+  },
+  "prompt_rounds": {
+    "max_inflight": 64,
+    "request_timeout": 600.0
+  },
+  "vllm_args": [
+    "--trust-remote-code",
+    "--tokenizer-mode",
+    "deepseek_v4",
+    "--tensor-parallel-size",
+    "2",
+    "--enable-expert-parallel",
+    "--enable-ep-weight-filter",
+    "--kv-cache-dtype",
+    "fp8",
+    "--block-size",
+    "256",
+    "--gpu-memory-utilization",
+    "0.92",
+    "--max-model-len",
+    "262144",
+    "--enable-auto-tool-choice",
+    "--tool-call-parser",
+    "deepseek_v4",
+    "--reasoning-parser",
+    "deepseek_v4"
+  ]
+}

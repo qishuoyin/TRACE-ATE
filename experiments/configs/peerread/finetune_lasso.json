@@ -1,0 +1,11 @@
+{
+  "benchmark": "peerread",
+  "features": "bow",
+  "seeds": [
+    2026
+  ],
+  "seeding": "per_task",
+  "runs": 1,
+  "lasso_alpha": 0.01,
+  "val_ratio": 0.2
+}

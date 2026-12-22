@@ -1,0 +1,11 @@
+{
+  "benchmark": "news",
+  "seeds": [
+    2026
+  ],
+  "seeding": "stream",
+  "runs": 1,
+  "val_ratio": 0.1,
+  "row_generator": "torch",
+  "lasso_alpha": 0.01
+}

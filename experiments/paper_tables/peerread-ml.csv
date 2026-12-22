@@ -1,0 +1,11 @@
+Method,Temporal shift,Temporal + mechanism shift
+TRACE-NN,0.0155 (0.0031),0.0206 (0.0065)
+l1-TCL (TARNet),0.0212 (0.0069),0.0305 (0.0049)
+l1-TCL (DragonNet),0.0249 (0.0052),0.0373 (0.0112)
+FIDDLE (target only),0.0374 (0.0057),0.0344 (0.0103)
+FIDDLE (source only),0.0340 (0.0078),0.0414 (0.0088)
+FIDDLE (pooled),0.0376 (0.0058),0.0415 (0.0118)
+Finetune LASSO,0.0517 (0.0110),0.0400 (0.0091)
+Finetune Vanilla-NN,0.0535 (0.0069),0.0709 (0.0091)
+CausalBERT (target only),0.0315 (0.0060),0.0264 (0.0055)
+CausalBERT (pooled),0.0169 (0.0056),0.0278 (0.0064)

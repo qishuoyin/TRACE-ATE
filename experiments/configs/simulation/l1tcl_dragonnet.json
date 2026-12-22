@@ -1,0 +1,19 @@
+{
+  "benchmark": "simulation",
+  "seeds": [
+    2026
+  ],
+  "seeding": "stream",
+  "runs": 1,
+  "save_nuisances": false,
+  "val_ratio": 0.3,
+  "adam_epochs": 100,
+  "sgd_epochs": 300,
+  "adam_patience": 2,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "transfer_learning_rate": 0.001,
+  "l1_reg": 0.001,
+  "restore_best": false,
+  "init_seed": 0
+}

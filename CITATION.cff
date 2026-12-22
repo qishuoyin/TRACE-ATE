@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the paper.
+title: "TRACE-ATE"
+type: software
+license: MIT
+version: 0.1.0
+authors: &authors
+  - family-names: Fan
+    given-names: Jianqing
+  - family-names: Feng
+    given-names: Ruirong
+  - family-names: Yin
+    given-names: Qishuo
+preferred-citation:
+  type: conference-paper
+  title: "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift"
+  authors: *authors
+  year: 2027
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  conference:
+    name: "The Fifteenth International Conference on Learning Representations (ICLR 2027)"
+  doi: 10.48550/arXiv.2612.06351
+  url: "https://arxiv.org/abs/2612.06351"

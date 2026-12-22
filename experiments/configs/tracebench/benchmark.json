@@ -1,0 +1,43 @@
+{
+  "embedding": {
+    "model_name": "Qwen/Qwen3-Embedding-8B",
+    "max_length": 32768,
+    "sentences_per_chunk": 3,
+    "max_chunks": 10
+  },
+  "labeling": {
+    "model": "qwen36-27b",
+    "label_max_tokens": 2048
+  },
+  "clustering": {
+    "embedding_model_name": "all-MiniLM-L6-v2",
+    "umap_n_neighbors": 30,
+    "umap_n_components": 5,
+    "umap_min_dist": 0.0,
+    "hdbscan_min_cluster_size": 50,
+    "hdbscan_min_samples": 5,
+    "vectorizer_min_df": 1,
+    "vectorizer_ngram_range": [
+      1,
+      2
+    ],
+    "reduce_outliers": false,
+    "reduce_outlier_threshold": 0.5,
+    "target_size": [
+      250,
+      750
+    ],
+    "seed": 2026
+  },
+  "pca_dim": 128,
+  "pairing": {
+    "target_min": 250,
+    "target_max": 500,
+    "source_min": 10,
+    "source_min_total": 5000,
+    "n_tasks": 25,
+    "seed": 2026
+  },
+  "cluster_seed": 2026,
+  "treatment_seed": 2026
+}

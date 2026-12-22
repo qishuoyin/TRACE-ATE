@@ -1,0 +1,24 @@
+{
+  "benchmark": "peerread",
+  "features": "bow",
+  "seeds": [
+    2026
+  ],
+  "seeding": "per_task",
+  "runs": 1,
+  "width": 300,
+  "sparsity": 300,
+  "target_sparsity": 150,
+  "r_bar": 20,
+  "m_source": 100,
+  "m_target": 25,
+  "delta": 1.0,
+  "depth": 4,
+  "epochs": 100,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "tau": 0.005,
+  "patience": 64,
+  "val_ratio": 0.2,
+  "restore_best": true
+}
